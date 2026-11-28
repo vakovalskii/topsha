@@ -97,7 +97,7 @@ async def _transcribe_openai_api(
     
     Args:
         session: aiohttp session
-        asr_url: Base URL сервера (например http://109.230.162.92:8500)
+        asr_url: Base URL сервера (например http://localhost:8500)
         audio_data: Аудио данные (OGG)
         language: Язык для транскрипции
         api_key: Bearer token для авторизации
